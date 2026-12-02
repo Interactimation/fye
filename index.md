@@ -17,7 +17,7 @@ layout: default
 * [Typing Skills](typing.md)
 [Writing Approaches](approaches.md)
 
-Here is my[Personal Essay](essay.md)
+Here is my [Personal Essay](essay.md)
 
 
 
