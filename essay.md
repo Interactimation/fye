@@ -2,4 +2,4 @@
 
 This is my essay.
 
-<img src="editor.jpg" alt="This is me" style="width:500px;">
+[This is my Biology Class](biology152.md)
