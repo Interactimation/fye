@@ -5,6 +5,8 @@ title: Getting to Know You
 
 ## Getting to Know You <br />(and Each Other)
 
+![Picture of me](teacher.jpg)
+
 One of the things your instructors will want to do is _get to know you_
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/vizL9uYUwCg?si=ukvSr5qkXQQ1kyBC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
