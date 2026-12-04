@@ -5,7 +5,7 @@ title: Getting to Know You
 
 ## Getting to Know You <br />(and Each Other)
 
-![Picture of me](teacher.jpg)
+![Picture of me](FYE.png)
 
 One of the things your instructors will want to do is _get to know you_
 
