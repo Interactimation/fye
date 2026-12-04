@@ -15,7 +15,8 @@ layout: default
 * [Get Started with GitHub](startGithub.md)
 * [Try a little HTML](html.md)
 * [Typing Skills](typing.md)
-[Writing Approaches](approaches.md)
+[Writing Approaches](approaches.md)\
+[BIO110 Human Anatomy](bio101.md)
 
 
 
