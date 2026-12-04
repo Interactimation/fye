@@ -18,8 +18,6 @@ layout: default
 * 
 [Writing Approaches](approaches.md)
 
-[BIO110 Human Anatomy](bio101.md)
-
 
 
 
